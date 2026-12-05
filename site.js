@@ -80,7 +80,11 @@
     document.querySelectorAll("[data-download]").forEach(function (link) {
       link.setAttribute("href", href);
       var labelNode = link.querySelector("[data-download-label]");
-      if (labelNode) labelNode.textContent = label;
+      if (labelNode) {
+        labelNode.textContent = link.closest(".download-split-sm")
+          ? "Download"
+          : label;
+      }
       var archNode = link.querySelector("[data-download-arch]");
       if (archNode) archNode.textContent = note + " · v" + version;
       var icon = link.querySelector("[data-download-icon]");
