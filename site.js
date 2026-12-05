@@ -28,9 +28,9 @@
       icon: "#i-linux",
     },
     "linux-arm64": {
-      file: "Hive-linux-aarch64.AppImage",
+      file: "Hive-linux-aarch64.deb",
       label: "Download for Linux",
-      arch: "arm64 · AppImage",
+      arch: "arm64 · .deb",
       icon: "#i-linux",
     },
   };
@@ -91,8 +91,9 @@
       if (icon && selected) icon.setAttribute("href", selected.icon);
     });
 
+    var currentAsset = platform === "linux-arm64" ? "linux-arm64-deb" : platform;
     document.querySelectorAll("[data-download-more] [data-asset]").forEach(function (item) {
-      var current = item.getAttribute("data-asset") === platform;
+      var current = item.getAttribute("data-asset") === currentAsset;
       item.classList.toggle("is-current", current);
       if (current) item.setAttribute("aria-current", "true");
       else item.removeAttribute("aria-current");
