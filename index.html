@@ -330,30 +330,97 @@
             <a class="text-link" href="#install">Try it on your config <span aria-hidden="true">→</span></a>
           </div>
           <figure class="split-shot">
-            <div class="window"><img src="./assets/validation.jpg" width="2200" height="1386" loading="lazy" alt="Hive's inspector showing a port error, key permission warning and OpenSSH findings for a host" /></div>
+            <div class="window"><img src="./assets/validation.jpg" width="2200" height="1386" alt="Hive's inspector showing a port error, key permission warning and OpenSSH findings for a host" /></div>
           </figure>
         </div>
       </section>
 
-      <section class="local-band">
-        <div class="wrap local-band-inner">
-          <div>
-            <p class="kicker">Local-first by construction</p>
-            <h2>No account. No telemetry.</h2>
-          </div>
-          <div class="local-band-copy">
-            <p>
-              Hive is a desktop app, not a service. Config edits, backups and preferences stay
-              on your machine. Connections use the system OpenSSH client.
+      <section class="section">
+        <div class="wrap split split-reverse">
+          <figure class="split-shot">
+            <div class="window"><img src="./assets/options.jpg" width="2200" height="1386" alt="Hive's option library with search, categories and a description of PreferredAuthentications" /></div>
+          </figure>
+          <div class="split-copy">
+            <p class="kicker">The manual, built in</p>
+            <h2>Stop guessing<br /><span class="accent">what an option does.</span></h2>
+            <p class="section-lead">
+              Search 84 common <code>ssh_config</code> options by name, description or
+              category. Hive shows the syntax, the default and a concrete example before
+              you add it.
             </p>
-            <div class="security-note">
-              <svg><use href="#i-shield"></use></svg>
-              <p>
-                <b>Untrusted configs:</b> <code>ssh -G</code> parses the whole file, and a
-                <code>Match exec</code> directive can run a local command. Hive flags this before
-                checking and only checks when you ask.
-              </p>
+            <ul class="check-list">
+              <li><svg><use href="#i-check"></use></svg><span>IdentityFile, ProxyJump, forwarding, multiplexing and security flags.</span></li>
+              <li><svg><use href="#i-check"></use></svg><span>Unknown options are allowed and clearly marked custom.</span></li>
+              <li><svg><use href="#i-check"></use></svg><span>Descriptions and hints fully localized in Russian and English.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <div class="section-head section-head-center">
+            <p class="kicker">How it works</p>
+            <h2>Three steps. No project setup.</h2>
+            <p class="section-lead">
+              Hive is a desktop editor over the file you already have. Nothing is installed
+              in your project and no service stays running.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-big">1</span>
+              <h3>Read the real file</h3>
+              <p>Open <code>~/.ssh/config</code> or pick another config. Hive resolves top-level Include files and keeps their load order visible.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-big">2</span>
+              <h3>Edit with guardrails</h3>
+              <p>Change a host or an option through the visual editor. Comments, indentation and line endings survive; the raw editor is always there.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-big">3</span>
+              <h3>Validate and save</h3>
+              <p>Static checks plus the system <code>ssh -G</code> show what OpenSSH sees. Saves are atomic, conflict-checked and backed up first.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="wrap">
+          <div class="section-head section-head-center">
+            <p class="kicker">Your file stays your file</p>
+            <h2>Local-first by construction.</h2>
+            <p class="section-lead">
+              Hive is a desktop app, not a service. No account, no telemetry, no analytics and
+              no network requests. Connections use the system OpenSSH client.
+            </p>
+          </div>
+          <div class="trust-grid">
+            <div class="trust-card">
+              <div class="feature-icon"><svg><use href="#i-shield"></use></svg></div>
+              <h3>No silent overwrites</h3>
+              <p>The file on disk is compared byte-for-byte before saving. If it changed, Hive stops and asks.</p>
             </div>
+            <div class="trust-card">
+              <div class="feature-icon"><svg><use href="#i-code"></use></svg></div>
+              <h3>Formatting preserved</h3>
+              <p>CRLF/LF, comments, inline notes, indentation and final-newline state are kept on every edit.</p>
+            </div>
+            <div class="trust-card">
+              <div class="feature-icon"><svg><use href="#i-terminal"></use></svg></div>
+              <h3>Transparent commands</h3>
+              <p>Shell commands are quoted and aliases are allowlisted. The effective check is explicit; <code>Match exec</code> is flagged first.</p>
+            </div>
+          </div>
+          <div class="security-note">
+            <svg><use href="#i-shield"></use></svg>
+            <p>
+              <b>A note on untrusted configs.</b> <code>ssh -G</code> parses the whole file. A
+              <code>Match exec</code> directive can run a local command while parsing, exactly as
+              it would under normal <code>ssh</code>. Only check configs you trust.
+            </p>
           </div>
         </div>
       </section>
