@@ -489,9 +489,10 @@ code {
 .ds-menu {
   position: absolute;
   top: calc(100% + 9px);
-  right: 0;
+  left: 0;
   z-index: 40;
-  width: min(340px, calc(100vw - 32px));
+  width: 100%;
+  min-width: 100%;
   padding: 8px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-md);
@@ -590,6 +591,11 @@ code {
   text-decoration: none;
 }
 
+.download-split-sm .ds-menu {
+  width: 310px;
+  min-width: 310px;
+}
+
 .download-split-sm .ds-main {
   min-height: 38px;
   padding: 8px 15px;
@@ -681,6 +687,21 @@ code {
   align-items: stretch;
   gap: 11px;
   margin-top: 29px;
+}
+
+.hero-actions .download-split {
+  width: min(100%, 330px);
+}
+
+.button-github {
+  gap: 9px;
+  min-width: 160px;
+}
+
+.button-github-icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
 }
 
 .hero-actions .button,
