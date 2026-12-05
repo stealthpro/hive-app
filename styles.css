@@ -1870,6 +1870,7 @@ code {
   right: 0;
   left: auto;
   width: 100%;
+  max-width: calc(100vw - 32px);
   max-height: min(70vh, 460px);
   overflow-y: auto;
   padding: 8px;
@@ -1995,4 +1996,8 @@ code {
   .steps-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.ds-more:not([open]) .ds-menu {
+  display: none;
 }
