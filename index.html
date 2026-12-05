@@ -359,83 +359,107 @@
       </section>
 
       <section class="section install" id="install">
-        <div class="wrap">
-          <div class="section-head section-head-center">
+        <div class="wrap install-grid-forthy">
+          <div class="download-panel">
             <p class="kicker">Download</p>
-            <h2>Get Hive for your machine.</h2>
-            <p class="section-lead">
-              Four native builds. Nothing to install in your project, no account and no runtime.
+            <h2>Get Hive for your OS</h2>
+            <p class="download-lead">
+              One download per system: a zip for macOS, an AppImage or a
+              <code>.deb</code> for Linux. The menu on the button lists every other
+              build. The builds are not notarized or Authenticode-signed, so the
+              first launch asks once.
             </p>
-          </div>
 
-          <div class="install-grid">
-            <a class="install-card" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-aarch64.zip">
-              <span class="install-icon"><svg><use href="#i-apple"></use></svg></span>
-              <span class="install-kicker">macOS</span>
-              <strong>Apple Silicon</strong>
-              <span class="install-note">arm64 · .zip</span>
-              <span class="install-cta">Download <span aria-hidden="true">↓</span></span>
-            </a>
-            <a class="install-card" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-x86_64.zip">
-              <span class="install-icon"><svg><use href="#i-apple"></use></svg></span>
-              <span class="install-kicker">macOS</span>
-              <strong>Intel</strong>
-              <span class="install-note">x86_64 · .zip</span>
-              <span class="install-cta">Download <span aria-hidden="true">↓</span></span>
-            </a>
-            <a class="install-card" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.AppImage">
-              <span class="install-icon"><svg><use href="#i-linux"></use></svg></span>
-              <span class="install-kicker">Linux</span>
-              <strong>x86_64</strong>
-              <span class="install-note">AppImage</span>
-              <span class="install-cta">Download <span aria-hidden="true">↓</span></span>
-            </a>
-            <a class="install-card" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.AppImage">
-              <span class="install-icon"><svg><use href="#i-linux"></use></svg></span>
-              <span class="install-kicker">Linux</span>
-              <strong>arm64</strong>
-              <span class="install-note">AppImage</span>
-              <span class="install-cta">Download <span aria-hidden="true">↓</span></span>
-            </a>
-          </div>
-
-          <p class="deb-line">
-            Prefer a system package? Linux
-            <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.deb">x86_64 .deb</a>
-            and
-            <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.deb">arm64 .deb</a>
-            are published alongside the AppImages.
-          </p>
-
-          <div class="install-details">
-            <div class="install-panel">
-              <h3>First launch</h3>
-              <p>
-                The 0.1.0 builds are unsigned and not notarized. On macOS, unzip and
-                <b>right-click → Open</b>. If needed, allow Hive in
-                <b>System Settings → Privacy &amp; Security</b>. On Linux,
-                <code>chmod +x</code> the AppImage, or install the matching <code>.deb</code>:
-              </p>
-              <pre><code>sudo apt install ./Hive-linux-x86_64.deb</code></pre>
+            <div class="download-split download-split-block" data-download-split>
+              <a class="button button-primary ds-main" data-download href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-aarch64.zip">
+                <span class="ds-icon"><svg class="icon" aria-hidden="true"><use href="#i-apple" data-download-icon></use></svg></span>
+                <span class="ds-copy"><span class="ds-label" data-download-label>Download for macOS</span><span class="button-note" data-download-arch>Apple Silicon · v0.1.0</span></span>
+              </a>
+              <details class="ds-more" data-download-more>
+                <summary class="ds-toggle" aria-label="All builds">
+                  <svg class="ds-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+                </summary>
+                <div class="ds-menu">
+                  <div class="ds-menu-title">All builds · <span data-version>0.1.0</span></div>
+                  <a class="ds-item" data-asset="macos" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-aarch64.zip">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-apple"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">macOS</span><span class="ds-item-note">Apple Silicon · aarch64 · zip</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-item" data-asset="macos-x86_64" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-x86_64.zip">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-apple"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">macOS</span><span class="ds-item-note">Intel · x86_64 · zip</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-item" data-asset="linux" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.AppImage">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-linux"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">Linux</span><span class="ds-item-note">x86_64 · AppImage</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-item" data-asset="linux-arm64" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.AppImage">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-linux"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">Linux</span><span class="ds-item-note">arm64 · AppImage</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-item" data-asset="linux-deb" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.deb">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-linux"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">Linux</span><span class="ds-item-note">x86_64 · .deb package</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-item" data-asset="linux-arm64-deb" href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.deb">
+                    <span class="ds-item-icon"><svg class="icon"><use href="#i-linux"></use></svg></span>
+                    <span class="ds-item-text"><span class="ds-item-title">Linux</span><span class="ds-item-note">arm64 · .deb package</span></span>
+                    <svg class="ds-check"><use href="#i-check"></use></svg>
+                  </a>
+                  <a class="ds-all" href="https://github.com/stealthpro/hive-app/releases">All releases &amp; checksums <span aria-hidden="true">→</span></a>
+                </div>
+              </details>
             </div>
-            <div class="install-panel">
-              <h3>Verify the download</h3>
-              <p>Every release includes a <code>SHA256SUMS</code> file. Check it before opening a build you downloaded:</p>
+
+            <div class="download-links">
+              <p><b>macOS</b> · <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-aarch64.zip">Hive-macos-aarch64.zip</a> (Apple Silicon) / <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-macos-x86_64.zip">Hive-macos-x86_64.zip</a> (Intel) — unzip, then right-click → Open.</p>
+              <p><b>Linux</b> · <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.AppImage">x86_64 AppImage</a> / <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.AppImage">arm64 AppImage</a> · <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-x86_64.deb">x86_64 .deb</a> / <a href="https://github.com/stealthpro/hive-app/releases/latest/download/Hive-linux-aarch64.deb">arm64 .deb</a> — AppImage <code>chmod +x</code>, the deb is installed with apt.</p>
+            </div>
+
+            <p class="download-actions">
+              <a href="https://github.com/stealthpro/hive-app/releases">All releases</a>
+              ·
+              <a href="https://github.com/stealthpro/hive-app/blob/main/CHANGELOG.md">Changelog</a>
+            </p>
+
+            <details class="verify-box">
+              <summary>Verify the download</summary>
+              <p>Download the matching <code>.sha256</code> file from the release page, then:</p>
               <pre><code>shasum -a 256 -c Hive-macos-aarch64.zip.sha256  # macOS
 sha256sum -c SHA256SUMS                        # Linux</code></pre>
-              <p class="install-links">
-                <a href="https://github.com/stealthpro/hive-app/releases/latest">All releases &amp; checksums</a>
-                ·
-                <a href="https://github.com/stealthpro/hive-app/blob/main/CHANGELOG.md">Changelog</a>
-              </p>
-            </div>
+            </details>
           </div>
 
-          <p class="requirements">
-            <b>Requirements:</b> macOS 11+ on Apple Silicon or Intel; a desktop Linux distribution
-            with WebKitGTK 4.1 and GTK 3; the OpenSSH client for the effective-config check and
-            Connect. Hive is not available for Windows yet.
-          </p>
+          <div class="install-info">
+            <div class="install-block">
+              <p class="kicker">Requirements</p>
+              <ul class="require-list">
+                <li><svg><use href="#i-check"></use></svg><span>macOS 11+ on Apple Silicon or Intel, or a desktop Linux distribution</span></li>
+                <li><svg><use href="#i-check"></use></svg><span>WebKitGTK 4.1 and GTK 3 on Linux</span></li>
+                <li><svg><use href="#i-check"></use></svg><span>The system OpenSSH client for the effective check and Connect</span></li>
+                <li><svg><use href="#i-check"></use></svg><span>Optional: an existing <code>~/.ssh/config</code>. Hive creates one if missing.</span></li>
+              </ul>
+            </div>
+
+            <div class="install-block">
+              <p class="kicker">First launch</p>
+              <ol class="launch-steps">
+                <li><span class="step-num">1</span><span><b>macOS:</b> unzip, then right-click <b>Hive.app → Open</b>.</span></li>
+                <li><span class="step-num">2</span><span><b>Linux:</b> <code>chmod +x</code> the AppImage, or <code>sudo apt install ./Hive-linux-&lt;arch&gt;.deb</code>.</span></li>
+                <li><span class="step-num">3</span><span>Open Hive. It reads <code>~/.ssh/config</code> and its top-level Include files.</span></li>
+              </ol>
+            </div>
+
+            <p class="install-note">
+              Hive is not available for Windows yet. The source and release assets are public;
+              the application is MIT licensed.
+            </p>
+          </div>
         </div>
       </section>
 
