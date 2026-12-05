@@ -21,8 +21,8 @@ python3 -m http.server 8080
 
 ## Deploy
 
-Push to `main`. `.github/workflows/pages.yml` uploads the repository root as the
-Pages artifact. Configure GitHub Pages to use **GitHub Actions** as its source.
+Push to `main`. GitHub Pages is configured to deploy from the `main` branch,
+repository root (`/`). The `.nojekyll` file keeps the static asset paths intact.
 
 ## License
 
