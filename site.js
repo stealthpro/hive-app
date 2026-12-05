@@ -28,6 +28,12 @@
       icon: "#i-linux",
     },
     "linux-arm64": {
+      file: "Hive-linux-aarch64.AppImage",
+      label: "Download for Linux",
+      arch: "arm64 · AppImage",
+      icon: "#i-linux",
+    },
+    "linux-arm64-deb": {
       file: "Hive-linux-aarch64.deb",
       label: "Download for Linux",
       arch: "arm64 · .deb",
@@ -91,7 +97,7 @@
       if (icon && selected) icon.setAttribute("href", selected.icon);
     });
 
-    var currentAsset = platform === "linux-arm64" ? "linux-arm64-deb" : platform;
+    var currentAsset = platform;
     document.querySelectorAll("[data-download-more] [data-asset]").forEach(function (item) {
       var current = item.getAttribute("data-asset") === currentAsset;
       item.classList.toggle("is-current", current);

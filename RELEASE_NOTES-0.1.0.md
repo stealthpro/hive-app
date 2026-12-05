@@ -10,7 +10,7 @@ Linux.
 | macOS | Apple Silicon (arm64) | `Hive-macos-aarch64.zip` |
 | macOS | Intel (x86_64) | `Hive-macos-x86_64.zip` |
 | Linux | x86_64 | `Hive-linux-x86_64.AppImage` / `Hive-linux-x86_64.deb` |
-| Linux | arm64 | `Hive-linux-aarch64.deb` |
+| Linux | arm64 | `Hive-linux-aarch64.AppImage` / `Hive-linux-aarch64.deb` |
 
 `SHA256SUMS` covers every asset.
 
